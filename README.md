@@ -2,7 +2,7 @@
 
 ## Hi there 👋
 
-I’m *Abdul Hakim Zelfi*, Fresh Information Technology graduate with hands-on experience as a Data Analyst Intern and a strong interest in data analytics, data science, and data-driven problem solving. Seeking opportunities to apply analytical and data science skills to support data-driven decision making and business performance.
+I’m *Abdul Hakim Zelfi*, Data Analyst with internship experience and a strong interest in data analytics, data science, and data-driven problem solving. Seeking opportunities to apply analytical and data science skills to support data-driven decision making and business performance.
 
 ---
 
